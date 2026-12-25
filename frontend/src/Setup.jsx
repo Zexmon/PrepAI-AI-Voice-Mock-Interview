@@ -43,7 +43,7 @@ function Setup() {
 
     try {
       const response = await axios.post(
-        "http://127.0.0.1:8000/api/questions",
+        "https://prepai-ai-voice-mock-interview.onrender.com/api/questions",
         {
           role: role,
           topics: topics,
